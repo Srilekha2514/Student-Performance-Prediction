@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Performance Prediction Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎓 Student Performance Prediction</h1>
+
+    <h2>Prediction Result</h2>
+
+    <hr>
+
+    <p><strong>👤 Student Name :</strong> {{ name }}</p>
+
+    <p><strong>📅 Attendance :</strong> {{ attendance }}%</p>
+
+    <p><strong>📚 Study Hours :</strong> {{ study_hours }}</p>
+
+    <p><strong>📝 Previous Marks :</strong> {{ previous_marks }}</p>
+
+    <p><strong>📖 Assignment Score :</strong> {{ assignment_score }}</p>
+
+    <hr>
+
+    <h2>📊 Predicted Final Marks : {{ prediction }}</h2>
+
+    <h2>🏆 Grade : {{ grade }}</h2>
+
+    <h2>✅ Status : {{ status }}</h2>
+
+    <h3>💡 Recommendation</h3>
+
+    <p>{{ recommendation }}</p>
+
+    <br>
+
+    <a href="/">⬅ Predict Another Student</a>
+
+    <br><br>
+
+    <br><br>
+
+    <a href="/download_pdf">📄 Download PDF Report</a>  
+
+</div>
+
+</body>
+</html>
