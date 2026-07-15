@@ -73,6 +73,7 @@ student_performance_prediction/
 - Grade
 - Pass / Fail Status
 - Personalized Recommendation
+- download pdf report
 
 ---
 
