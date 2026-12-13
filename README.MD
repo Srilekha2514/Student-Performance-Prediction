@@ -81,3 +81,4 @@ student_performance_prediction/
 
 - ✔ Student Performance Prediction
 - ✔ Student Name Input
+This project predicts student academic performance using Machine Learning. It uses attendance, study hours, previous marks, and assignment scores to predict final marks. The system is developed using Python, Flask, and Linear Regression.
